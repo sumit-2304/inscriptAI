@@ -1,0 +1,10 @@
+{
+  "name": "impact-project",
+  "private": true,
+  "scripts": {
+    "dev": "cd inscript-frontend && npm run dev",
+    "build": "cd inscript-frontend && npm run build",
+    "preview": "cd inscript-frontend && npm run preview",
+    "lint": "cd inscript-frontend && npm run lint"
+  }
+}
